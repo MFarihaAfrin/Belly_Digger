@@ -1,0 +1,159 @@
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+body{
+    background:#f1e6dc;
+}
+
+/* ------------------Header Section------------------- */
+.navbar{
+    background-color: #1b130e;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 60px;
+}
+.logo{
+    height: 50px;
+    width: 50px;
+}
+.logo img{
+    height: 100%;
+    width: 100%;
+}
+
+.menus{
+    
+}
+.menus ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.menus ul li{
+    font-size: 18px;
+    font-weight: 500;
+}
+.menus ul li a{
+    text-decoration: none;
+    color: rgb(231, 113, 40);
+}
+
+
+/* -----------------------Hero Section------------------ */
+.hero{
+    background-image: url(./images/hero.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+   
+}
+.hero .hero-content{
+    padding: 400px 0;
+    text-align: center;
+    color: white;
+    font-size: 40px;
+}
+
+/* ----------Card Section-------------- */
+
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card_section{
+    margin: 50px auto;
+    align-items: center;
+    text-align: center;
+
+}
+
+.all_cards{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+/*.card{
+    width: 250px;
+    height: 500px;
+}*/
+ 
+.card{ background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    }
+
+.card_image{
+    height: 300px;
+    width: 250px;
+    border-radius: 5px;
+}
+.card_image img{
+    height: 100%;
+    width: 100%;
+    border-radius: 5px;
+}
+
+.card h3{
+    color: #1b130e;
+    font-size: 20px;
+    text-align: center;
+}
+.card p{
+    color: rgb(72, 68, 47);
+    font-size: 15px;
+    text-align: center;
+
+}
+.card button{
+    background-color: #4f3729;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 30px;
+}
+
+.card button:hover{
+    background-color: #94684a;
+}
+.card button a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+
+}
+/* --------------------Image Gallery Section--------------------- */
+
+.image_gallery{
+    margin: 110px;
+    text-align: center;
+}
+.images{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: center;
+    gap: 10px;
+}
+
+/*---------------------Banner---------------------*/
+.banner{
+    height:50vh;
+    display:flex;
+    justify-content:center;
+    color:black;
+    text-align:center;
+}
+
+/* --------------------Footer Section---------------------------- */
+footer{
+    background-color: #1b130e;
+    color:rgb(231, 113, 40);
+    padding: 20px;
+    margin-top: 30px;
+    text-align: center;
+    font-size: 20px;
+}
